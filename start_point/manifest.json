@@ -1,14 +1,14 @@
 {
-  "display_name": "Ruby 4.0.9, RSpec 3.13.2",
+  "display_name": "Ruby 4.0.10, RSpec 3.13.2",
   "language": [
     "Ruby",
-    "4.0.9"
+    "4.0.10"
   ],
   "test_framework": [
     "RSpec",
     "3.13.2"
   ],
-  "image_name": "ghcr.io/cyber-dojo-languages/ruby_rspec:1dcb5be@sha256:656f951c636151f43926c87bd323357ef978b20ac1da66c9e596ab6df2a2b7d3",
+  "image_name": "ghcr.io/cyber-dojo-languages/ruby_rspec:1fbe1a1@sha256:226ff3502571f6120b2b5286ae79a7d6b87bf4276781f6eee4ff06f2a16fcad8",
   "visible_filenames": [
     "hiker_spec.rb",
     "hiker.rb",
